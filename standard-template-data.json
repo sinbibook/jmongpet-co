@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.15.0",
-    "generatedAt": "2026-12-17T05:31:02.388873154Z",
+    "version": "1.16.0",
+    "generatedAt": "2026-12-17T05:31:54.203978782Z",
     "templateType": "trip_b",
     "propertyId": "69b0b77b-ddf3-4ed7-9e9b-902c26f034fd",
     "homepageId": "01a1affb-4717-7edc-b1fe-d85dbbc06ac1"
@@ -414,6 +414,31 @@
         ]
       },
       {
+        "id": "01a28278-4a27-72dd-b38d-e33a78c8850c",
+        "name": "찜질방",
+        "description": "",
+        "usageGuide": "- 이용날짜 : 사계절\n- 이용객실 : 전객실\n- 이용요금 : 1인 5.000 원(1박기준)\n- 이용복장 : 찜질복 (대여가능)\n- 수용인원 : 한타임 6명까지\n\n*이용1일전까지예약필요(1시간이용)",
+        "displayOrder": 5,
+        "images": [
+          {
+            "id": "01a2827c-1752-7dff-b58c-17a6faee69d9",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a28278-4a27-72dd-b38d-e33a78c8850c/main/1797485499737-stp3pgarge.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2827c-16a4-759b-b58d-cd450c8c143e",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a28278-4a27-72dd-b38d-e33a78c8850c/main/1797485499738-pejlo74ig0.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
+      {
         "id": "d697aaae-bcdd-46db-875a-a8ad0ac1db83",
         "name": "운동시설",
         "description": "",
@@ -733,7 +758,7 @@
           {
             "id": "01a2827a-dbfb-77df-a3e3-f2bbc9023b85",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/17/Lh60pWR7wAdb.jpg",
-            "sortOrder": 1,
+            "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -743,7 +768,7 @@
           {
             "id": "01a2827a-dbfb-7d6f-ad09-5e2377afa850",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/17/1T5yiO9uqPmf.jpg",
-            "sortOrder": 2,
+            "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -751,7 +776,7 @@
           {
             "id": "01a2827a-dbfb-7dfd-98fb-9d901a79e21c",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/17/rJHml3kNv4s9.jpg",
-            "sortOrder": 3,
+            "sortOrder": 1,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -759,7 +784,7 @@
           {
             "id": "01a2827a-dbfc-756a-9374-c203e3f598db",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/17/QPyZFqGoWf1d.jpg",
-            "sortOrder": 4,
+            "sortOrder": 2,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -767,7 +792,7 @@
           {
             "id": "01a2827a-dbfc-764e-9bea-d46b55edc904",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/17/c01izYN7MlQA.jpg",
-            "sortOrder": 5,
+            "sortOrder": 3,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -775,7 +800,7 @@
           {
             "id": "01a2827a-dbfc-7fd9-8d82-b99b0eff30b9",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/17/7KZPpV65vgdW.jpg",
-            "sortOrder": 6,
+            "sortOrder": 4,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -783,7 +808,7 @@
           {
             "id": "01a2827a-dbfd-7083-a66e-23dfa8f2d63a",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/17/8vcquAbQ2FCn.jpg",
-            "sortOrder": 7,
+            "sortOrder": 5,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -791,7 +816,7 @@
           {
             "id": "01a2827a-dbfd-70b6-9ef7-8a686c5b9c90",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/17/ylTFCjXWuPgI.jpg",
-            "sortOrder": 8,
+            "sortOrder": 6,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -799,7 +824,7 @@
           {
             "id": "01a2827a-dbfd-7107-99b8-7999601c7b3f",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/17/1NMV2qbL9pck.jpg",
-            "sortOrder": 9,
+            "sortOrder": 7,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -807,7 +832,7 @@
           {
             "id": "01a2827a-dbfd-7192-af04-b34c94f053f3",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/17/ZY9XEQ2xqKNp.jpg",
-            "sortOrder": 10,
+            "sortOrder": 8,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -815,7 +840,7 @@
           {
             "id": "01a2827a-dbfd-71f6-af33-a52333677a53",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/17/aoM7ONRYUldq.jpg",
-            "sortOrder": 11,
+            "sortOrder": 9,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -823,7 +848,7 @@
           {
             "id": "01a2827a-dbfd-7248-a424-204bc10a36b4",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/17/83a7kAhem6sn.jpg",
-            "sortOrder": 12,
+            "sortOrder": 10,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -831,7 +856,7 @@
           {
             "id": "01a2827a-dbfd-728d-ab3a-e4db73a858da",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/17/hctvVewUimlE.jpg",
-            "sortOrder": 13,
+            "sortOrder": 11,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -839,7 +864,7 @@
           {
             "id": "01a2827a-dbfd-72da-a312-5fa64c2ce30f",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/17/7wENxiU1cKsG.jpg",
-            "sortOrder": 14,
+            "sortOrder": 12,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -847,7 +872,7 @@
           {
             "id": "01a2827a-dbfd-7317-825f-782a32f06b5b",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/17/GtQCDLOoSbBy.jpg",
-            "sortOrder": 15,
+            "sortOrder": 13,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -855,7 +880,7 @@
           {
             "id": "01a2827a-dbfd-73b1-857d-327713e5229b",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/17/m79by0iK1HMp.jpg",
-            "sortOrder": 16,
+            "sortOrder": 14,
             "description": "",
             "isSelected": true,
             "blockId": null
