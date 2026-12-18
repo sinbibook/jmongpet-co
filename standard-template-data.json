@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.24.0",
-    "generatedAt": "2026-12-18T02:13:44.305881116Z",
+    "version": "1.25.0",
+    "generatedAt": "2026-12-18T02:16:17.423715013Z",
     "templateType": "trip_b",
     "propertyId": "69b0b77b-ddf3-4ed7-9e9b-902c26f034fd",
     "homepageId": "01a1affb-4717-7edc-b1fe-d85dbbc06ac1"
@@ -2803,14 +2803,14 @@
                 ],
                 "videos": [ ],
                 "mediaType": "image",
-                "description": "Mordern & Simple 펜션,\n가평 제이몽 바베큐&애견 전문 펜션에 오신 것을 환영합니다."
+                "description": "Mordern & Simple 펜션,\n가평 제이몽 촌캉스 펜션에 오신 것을 환영합니다."
               },
               "essence": {
                 "title": "",
                 "images": [ ],
                 "videos": [ ],
                 "mediaType": "image",
-                "description": "편안함과 즐거움이 있는곳, 가평 제이몽 바베큐&애견 전문 펜션"
+                "description": "편안함과 즐거움이 있는곳, 가평 제이몽 촌캉스 펜션"
               },
               "gallery": {
                 "title": "FOREST & HEALING",
@@ -3005,7 +3005,7 @@
                     "blockId": null
                   }
                 ],
-                "description": "가평 제이몽 바베큐&애견 전문 펜션은 아름다운 자연의 풍경과,\n관광지를 함께 즐기기에 최적의 장소에 위치해 있습니다."
+                "description": "가평 제이몽 촌캉스 펜션은 아름다운 자연의 풍경과,\n관광지를 함께 즐기기에 최적의 장소에 위치해 있습니다."
               },
               "about": [
                 {
@@ -3053,7 +3053,7 @@
                     }
                   ],
                   "blockId": "24f58360-d831-4f3a-a328-089d70a05d90",
-                  "description": "마음의 여유와 즐거움으로 가득한,\n가평 제이몽 바베큐&애견 전문 펜션에 오신 것을 환영합니다.\n반려견과 함께 즐기실 수 있는 다양한 부대시설과\n소중한 반려견과 행복한 추억을 쌓을 수 있는 순간이\n진정한 힐링의 시간을 선물할 것입니다."
+                  "description": "마음의 여유와 즐거움으로 가득한,\n가평 제이몽 촌캉스 펜션에 오신 것을 환영합니다.\n반려견과 함께 즐기실 수 있는 다양한 부대시설과\n소중한 반려견과 행복한 추억을 쌓을 수 있는 순간이\n진정한 힐링의 시간을 선물할 것입니다."
                 },
                 {
                   "title": "Landscape, Jmong",
@@ -3100,7 +3100,7 @@
                     }
                   ],
                   "blockId": "757f23cc-7ded-4a90-8300-f80b514348c8",
-                  "description": "푸르른 자연과 맑은 공기,\n가평 제이몽 바베큐&애견 전문 펜션의 깨끗하고 안락한 객실로\n몸과 마음이 모두 편안한\n힐링의 시간이 되시길 바랍니다."
+                  "description": "푸르른 자연과 맑은 공기,\n가평 제이몽 촌캉스 펜션의 깨끗하고 안락한 객실로\n몸과 마음이 모두 편안한\n힐링의 시간이 되시길 바랍니다."
                 }
               ]
             }
@@ -3114,7 +3114,7 @@
                 "hero": {
                   "title": "Rooms Detail",
                   "images": [ ],
-                  "description": "편안한 휴식을 선물해드리는\n가평 제이몽 바베큐&애견 전문 펜션의 객실을 만나보세요."
+                  "description": "편안한 휴식을 선물해드리는\n가평 제이몽 촌캉스 펜션의 객실을 만나보세요."
                 },
                 "gallery": {
                   "title": "",
@@ -3131,7 +3131,7 @@
                 "hero": {
                   "title": "Rooms Detail",
                   "images": [ ],
-                  "description": "편안한 휴식을 선물해드리는\n가평 제이몽 바베큐&애견 전문 펜션의 객실을 만나보세요."
+                  "description": "편안한 휴식을 선물해드리는\n가평 제이몽 촌캉스 펜션의 객실을 만나보세요."
                 },
                 "gallery": {
                   "title": "",
@@ -3148,7 +3148,7 @@
                 "hero": {
                   "title": "Rooms Detail",
                   "images": [ ],
-                  "description": "편안한 휴식을 선물해드리는\n가평 제이몽 바베큐&애견 전문 펜션의 객실을 만나보세요."
+                  "description": "편안한 휴식을 선물해드리는\n가평 제이몽 촌캉스 펜션의 객실을 만나보세요."
                 },
                 "gallery": {
                   "title": "",
@@ -3165,7 +3165,7 @@
                 "hero": {
                   "title": "Rooms Detail",
                   "images": [ ],
-                  "description": "편안한 휴식을 선물해드리는\n가평 제이몽 바베큐&애견 전문 펜션의 객실을 만나보세요."
+                  "description": "편안한 휴식을 선물해드리는\n가평 제이몽 촌캉스 펜션의 객실을 만나보세요."
                 },
                 "gallery": {
                   "title": "",
@@ -3182,7 +3182,7 @@
                 "hero": {
                   "title": "Rooms Detail",
                   "images": [ ],
-                  "description": "편안한 휴식을 선물해드리는\n가평 제이몽 바베큐&애견 전문 펜션의 객실을 만나보세요."
+                  "description": "편안한 휴식을 선물해드리는\n가평 제이몽 촌캉스 펜션의 객실을 만나보세요."
                 },
                 "gallery": {
                   "title": "",
@@ -3199,7 +3199,7 @@
                 "hero": {
                   "title": "Rooms Detail",
                   "images": [ ],
-                  "description": "편안한 휴식을 선물해드리는\n가평 제이몽 바베큐&애견 전문 펜션의 객실을 만나보세요."
+                  "description": "편안한 휴식을 선물해드리는\n가평 제이몽 촌캉스 펜션의 객실을 만나보세요."
                 },
                 "gallery": {
                   "title": "",
@@ -3216,7 +3216,7 @@
                 "hero": {
                   "title": "Rooms Detail",
                   "images": [ ],
-                  "description": "편안한 휴식을 선물해드리는\n가평 제이몽 바베큐&애견 전문 펜션의 객실을 만나보세요."
+                  "description": "편안한 휴식을 선물해드리는\n가평 제이몽 촌캉스 펜션의 객실을 만나보세요."
                 },
                 "gallery": {
                   "title": "",
@@ -3233,7 +3233,7 @@
                 "hero": {
                   "title": "Rooms Detail",
                   "images": [ ],
-                  "description": "편안한 휴식을 선물해드리는\n가평 제이몽 바베큐&애견 전문 펜션의 객실을 만나보세요."
+                  "description": "편안한 휴식을 선물해드리는\n가평 제이몽 촌캉스 펜션의 객실을 만나보세요."
                 },
                 "gallery": {
                   "title": "",
@@ -3527,7 +3527,7 @@
         }
       },
       "property": {
-        "name": "가평 제이몽 바베큐&애견 전문 펜션",
+        "name": "가평 제이몽 촌캉스 펜션",
         "images": [
           {
             "id": "01a1affb-d9f5-703f-9306-3ff33d22bf97",
