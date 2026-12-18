@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.22.0",
-    "generatedAt": "2026-12-18T02:01:42.542412600Z",
+    "version": "1.23.0",
+    "generatedAt": "2026-12-18T02:03:26.727693813Z",
     "templateType": "trip_b",
     "propertyId": "69b0b77b-ddf3-4ed7-9e9b-902c26f034fd",
     "homepageId": "01a1affb-4717-7edc-b1fe-d85dbbc06ac1"
@@ -2810,7 +2810,7 @@
                 "images": [ ],
                 "videos": [ ],
                 "mediaType": "image",
-                "description": ""
+                "description": "편안함과 즐거움이 있는곳, 가평 제이몽 바베큐&애견 전문 펜션"
               },
               "gallery": {
                 "title": "FOREST & HEALING",
