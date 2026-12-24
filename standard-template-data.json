@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.32.0",
-    "generatedAt": "2026-12-24T09:20:08.880398373Z",
+    "version": "1.33.0",
+    "generatedAt": "2026-12-24T09:27:00.245769244Z",
     "templateType": "trip_b",
     "propertyId": "69b0b77b-ddf3-4ed7-9e9b-902c26f034fd",
     "homepageId": "01a1affb-4717-7edc-b1fe-d85dbbc06ac1"
@@ -72,6 +72,47 @@
       "securityDeposit": 0
     },
     "facilities": [
+      {
+        "id": "01a2a756-d1d4-7635-a7bf-0e6a3fdd76a0",
+        "name": "촌캉스",
+        "description": "바쁜 일상에서 잠시 벗어나\n정겨운 시골 풍경 속에서 느긋한 하루를 보내세요.",
+        "usageGuide": "",
+        "displayOrder": 0,
+        "images": [
+          {
+            "id": "01a2a75b-131a-780f-920f-43eb399a4c46",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2a756-d1d4-7635-a7bf-0e6a3fdd76a0/main/1798104091828-vrvf68egnd.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2a75b-1306-783e-9dcb-6cfca8bd098d",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2a756-d1d4-7635-a7bf-0e6a3fdd76a0/main/1798104091839-4khjt2wznz.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2a75b-19df-7754-99b5-e859b78fe6b9",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2a756-d1d4-7635-a7bf-0e6a3fdd76a0/main/1798104091821-y9b12bcpwo.jpg",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2a75b-15f4-7292-b33a-333cd886eb0f",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2a756-d1d4-7635-a7bf-0e6a3fdd76a0/main/1798104091839-lq7a2zzgri.jpg",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
       {
         "id": "d2750eb6-29f4-42a7-8291-b62b8c8be10f",
         "name": "공용수영장",
@@ -3030,7 +3071,7 @@
                     {
                       "id": "01a1affb-d836-737e-853b-7b148bec4720",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1affb-4717-7edc-b1fe-d85dbbc06ac1/main_about/1793953847795-it9bnxwipy.jpg",
-                      "sortOrder": 0,
+                      "sortOrder": 5,
                       "description": "",
                       "isSelected": true,
                       "blockId": "24f58360-d831-4f3a-a328-089d70a05d90"
@@ -3038,7 +3079,15 @@
                     {
                       "id": "01a1affb-d837-7ec5-9910-7595b683bb92",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1affb-4717-7edc-b1fe-d85dbbc06ac1/main_about/1793953848075-nifpnghbye.jpg",
-                      "sortOrder": 1,
+                      "sortOrder": 6,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "24f58360-d831-4f3a-a328-089d70a05d90"
+                    },
+                    {
+                      "id": "01a2a760-04d0-7a04-a6f5-1bf3fbcdf1f8",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1affb-4717-7edc-b1fe-d85dbbc06ac1/main_about/1798104417124-d5ubfo5yej.jpg",
+                      "sortOrder": 7,
                       "description": "",
                       "isSelected": true,
                       "blockId": "24f58360-d831-4f3a-a328-089d70a05d90"
@@ -3046,15 +3095,7 @@
                     {
                       "id": "01a1affb-d930-781f-8e85-755a3cee77ef",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1affb-4717-7edc-b1fe-d85dbbc06ac1/main_about/1793953848495-pnmrtqslyb.jpg",
-                      "sortOrder": 2,
-                      "description": "",
-                      "isSelected": true,
-                      "blockId": "24f58360-d831-4f3a-a328-089d70a05d90"
-                    },
-                    {
-                      "id": "01a1affb-d865-7c30-8e43-c759a92da1e7",
-                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1affb-4717-7edc-b1fe-d85dbbc06ac1/main_about/1793953848506-xcn6quhyn2.jpg",
-                      "sortOrder": 3,
+                      "sortOrder": 8,
                       "description": "",
                       "isSelected": true,
                       "blockId": "24f58360-d831-4f3a-a328-089d70a05d90"
@@ -3062,7 +3103,7 @@
                     {
                       "id": "01a1affb-d88b-76df-931b-aa190a3d6c7c",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1affb-4717-7edc-b1fe-d85dbbc06ac1/main_about/1793953848594-ard7wpdzkh.jpg",
-                      "sortOrder": 4,
+                      "sortOrder": 9,
                       "description": "",
                       "isSelected": true,
                       "blockId": "24f58360-d831-4f3a-a328-089d70a05d90"
@@ -3077,7 +3118,7 @@
                     {
                       "id": "01a1affb-d8eb-7127-89d6-cc75f95b8de9",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1affb-4717-7edc-b1fe-d85dbbc06ac1/main_about/1793953848529-qilcel5nyv.jpg",
-                      "sortOrder": 5,
+                      "sortOrder": 0,
                       "description": "",
                       "isSelected": true,
                       "blockId": "757f23cc-7ded-4a90-8300-f80b514348c8"
@@ -3085,7 +3126,7 @@
                     {
                       "id": "01a1affb-d891-7b20-a48c-ed13d778988a",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1affb-4717-7edc-b1fe-d85dbbc06ac1/main_about/1793953848626-z9jr9mz3sh.jpg",
-                      "sortOrder": 6,
+                      "sortOrder": 1,
                       "description": "",
                       "isSelected": true,
                       "blockId": "757f23cc-7ded-4a90-8300-f80b514348c8"
@@ -3093,7 +3134,7 @@
                     {
                       "id": "01a1affb-d8b4-73c3-a124-c53fb3a916bf",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1affb-4717-7edc-b1fe-d85dbbc06ac1/main_about/1793953848828-jmnb599dpb.jpg",
-                      "sortOrder": 7,
+                      "sortOrder": 2,
                       "description": "",
                       "isSelected": true,
                       "blockId": "757f23cc-7ded-4a90-8300-f80b514348c8"
@@ -3101,7 +3142,7 @@
                     {
                       "id": "01a1affb-d8c0-7254-96e8-53b6f29ee8ec",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1affb-4717-7edc-b1fe-d85dbbc06ac1/main_about/1793953849078-z484h8xuur.jpg",
-                      "sortOrder": 8,
+                      "sortOrder": 3,
                       "description": "",
                       "isSelected": true,
                       "blockId": "757f23cc-7ded-4a90-8300-f80b514348c8"
@@ -3109,7 +3150,7 @@
                     {
                       "id": "01a1affb-d969-7e65-9da3-f8eacd9c753d",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1affb-4717-7edc-b1fe-d85dbbc06ac1/main_about/1793953849310-hlxzuvv09w.jpg",
-                      "sortOrder": 9,
+                      "sortOrder": 4,
                       "description": "",
                       "isSelected": true,
                       "blockId": "757f23cc-7ded-4a90-8300-f80b514348c8"
